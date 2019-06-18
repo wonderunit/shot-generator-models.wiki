@@ -1,5 +1,3 @@
-storyboarder object
-
 # Basic Objects for Shot Generator
 
 Chair
