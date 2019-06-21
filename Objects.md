@@ -61,11 +61,11 @@ Objects
 - [ ] Lamp
 
 Primitives:
-- [ ] Pyramid
-- [ ] Wedge
-- [ ] Sphere
-- [ ] Cylinder
-- [ ] Hollow Cylinder
+- [x] Pyramid
+- [x] Wedge
+- [x] Sphere
+- [x] Cylinder
+- [x] Hollow Cylinder
 - [ ] Cone
 
 Rocks
