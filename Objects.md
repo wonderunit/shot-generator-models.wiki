@@ -40,6 +40,7 @@ Window:
 - [ ] single
 
 Stairs:
+- [x] single width - 6
 - [ ] Double
 - [ ] 4x
 
