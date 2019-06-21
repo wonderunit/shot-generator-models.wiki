@@ -1,11 +1,12 @@
 # Basic Objects for Shot Generator
 
 Chair
-- [ ] Box Chair
-- [ ] box chair with arm rests
+- [x] Box chair 
+- [x] box chair with arm rests
 - [ ] Office Chair
 - [ ] Office chair with arm rests
-- [ ] Sofa chair
+- [x] Sofa chair
+- [x] Modern chair
 - [ ] Stool
 
 Sofa
