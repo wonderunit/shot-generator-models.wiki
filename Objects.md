@@ -3,19 +3,19 @@
 Chair
 - [x] Box chair 
 - [x] box chair with arm rests
-- [ ] Office Chair
-- [ ] Office chair with arm rests
+- [ ] **Office Chair**
+- [ ] **Office chair with arm rests**
 - [x] Sofa chair
 - [x] Modern chair
 - [x] Stool mini
-- [ ] stool
-- [ ] bar stool
-- [ ] bar chair
+- [ ] **stool**
+- [ ] **bar stool**
+- [ ] **bar chair**
 
 Sofa
-- [ ] wide
-- [ ] L and reverse
-- [ ] ottoman
+- [ ] **wide**
+- [ ] **L and reverse**
+- [ ] **ottoman**
 
 Table
 - [x] coffee table rectangle
@@ -78,12 +78,12 @@ Rocks
 - [ ] Cube
 
 Vehicle:
-- [ ] SUV
-- [ ] bus
+- [ ] **SUV**
+- [ ] **bus**
 
 Tree:
-- [ ] bushy
-- [ ] no leaves  
+- [ ] **bushy**
+- [ ] **no leaves**
 
 
 # Object Categories
@@ -93,8 +93,8 @@ http://cocodataset.org/#explore
 **Personal Objects**
 - [ ] backpack
 - [ ] umbrella
-- [ ] purse
-- [ ] suitcase
+- [ ] **purse**
+- [ ] **suitcase**
 
 **Transportation**
 - [ ] bike
@@ -106,7 +106,9 @@ http://cocodataset.org/#explore
 - [ ] boat
 
 **Outdoor**
-- [ ] bench
+- [ ] **bench**
+- [ ] building 
+- [ ] house
 - [ ] street light
 - [ ] sign
 - [ ] fire hydrant
@@ -138,13 +140,14 @@ Sports Objects
 - [ ] tennis raquet
 
 Table Objects
-- [ ] Bottle
-- [ ] Wine Glass
-- [ ] Cup
-- [ ] Fork
-- [ ] Knife
-- [ ] Spoon
-- [ ] Bowl
+- [ ] **Bottle**
+- [ ] **Wine Glass**
+- [ ] **Cup**
+- [ ] **Mug**
+- [ ] **Fork**
+- [ ] **Knife**
+- [ ] **Spoon**
+- [ ] **Bowl**
 
 Food Objects
 - [ ] Banana
@@ -161,30 +164,28 @@ Food Objects
 Furniture
 - [ ] Chair
 - [ ] Couch
-- [ ] Potted Plant
+- [ ] **Potted Plant**
 - [ ] Bed
 - [ ] Table
-- [ ] Toilet
+- [ ] **American Toilet**
 
 Electronics Objects
-- [ ] TV
-- [ ] Computer
-- [ ] Mouse
+- [ ] **Flatscreen TV**
+- [ ] **Laptop Computer (open and closed)** 
 - [ ] Remote Control
-- [ ] Keyboard
-- [ ] Cell phone
+- [ ] Smart Phone
 
 Home Appliances
-- [ ] Microwave
-- [ ] Stove
+- [ ] **Microwave**
+- [ ] **Stove**
 - [ ] Toaster
-- [ ] Sink
-- [ ] Refrigerator
+- [ ] **Sink**
+- [ ] **Refrigerator**
 
 Common Objects
-- [ ] Book
-- [ ] Clock
-- [ ] Vase
+- [ ] **Book (open and closed and v)**
+- [ ] **Clock (no hands, basically just a cylinder)**
+- [ ] **Vase**
 - [ ] Scissors
 - [ ] Teddy bear
 - [ ] Hairdryer
