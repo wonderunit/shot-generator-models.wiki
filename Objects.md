@@ -15,18 +15,18 @@ Sofa
 - [ ] ottoman
 
 Table
-- [ ] coffee table rectangle
+- [x] coffee table rectangle
 - [ ] coffee table circle
-- [ ] bedside square
-- [ ] seat height square
-- [ ] seat height rectangle (desk)
+- [x] nightstand
+- [ ] seat height desk
+- [x] seat height square
+- [x] seat height rectangle
 - [ ] seat height rectangle large (conference)
-- [ ] seat height circle (dinner)
-- [ ] kitchen counter
-- [ ] bar table square
-- [ ] bar table rectangle
-- [ ] bar table round
-- [ ] bar table square
+- [x] seat height circle (dinner)
+- [x] kitchen counter
+- [x] bar table square
+- [x] bar table rectangle
+- [x] bar table round
 - [ ] rectangle (standing desk)
 
 Door:
