@@ -43,9 +43,9 @@ Stairs:
 - [ ] 4x
 
 Bed
-- [ ] single
-- [ ] Double
-- [ ] King
+- [x] single
+- [x] Double
+- [x] King
 
 Cabinet
 - [ ] Dresser
