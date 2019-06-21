@@ -48,8 +48,9 @@ Bed
 - [x] King
 
 Cabinet
-- [ ] Dresser
-- [ ] Bookshelf
+- [x] Dresser - 3 drawers
+- [x] Dresser - 5 drawers
+- [x] Bookshelf
 
 Railing  
 - [ ] Hand rail
