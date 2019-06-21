@@ -7,7 +7,10 @@ Chair
 - [ ] Office chair with arm rests
 - [x] Sofa chair
 - [x] Modern chair
-- [ ] Stool
+- [x] Stool mini
+- [ ] stool
+- [ ] bar stool
+- [ ] bar chair
 
 Sofa
 - [ ] wide
