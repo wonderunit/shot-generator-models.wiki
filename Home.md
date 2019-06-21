@@ -1,1 +1,8 @@
-Welcome to the shot-generator-models wiki!
+How to use custom models
+
+### Characters
+
+### Objects
+
+### Environments
+
