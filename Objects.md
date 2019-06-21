@@ -30,10 +30,10 @@ Table
 - [ ] rectangle (standing desk)
 
 Door:
-- [ ] Door
-- [ ] Door frame
-- [ ] Double Door
-- [ ] Double door frame
+- [x] Door
+- [x] Door frame
+- [x] Double door
+- [x] Double door frame
 
 Window:
 - [ ] Double pane
