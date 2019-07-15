@@ -3,23 +3,22 @@
 Chair
 - [x] Box chair 
 - [x] box chair with arm rests
-- [ ] **Office Chair**
-- [ ] **Office chair with arm rests**
+- [x] Office chair with arm rests
 - [x] Sofa chair
 - [x] Modern chair
 - [x] Stool mini
-- [ ] **stool**
-- [ ] **bar stool**
-- [ ] **bar chair**
+- [x] stool
+- [x] bar stool
+- [x] bar chair
 
 Sofa
-- [ ] **wide**
-- [ ] **L and reverse**
+- [x] wide
+- [x] L and reverse
 - [ ] **ottoman**
 
 Table
 - [x] coffee table rectangle
-- [ ] coffee table circle
+- [x] coffee table circle
 - [x] nightstand
 - [ ] seat height desk
 - [x] seat height square
@@ -39,8 +38,8 @@ Door:
 - [x] Double door frame
 
 Window:
-- [ ] Double pane
-- [ ] single
+- [x] Double pane
+- [x] single
 
 Stairs:
 - [x] single width - 6
@@ -78,6 +77,10 @@ Rocks
 - [ ] Cube
 
 Vehicle:
+- [x] bike bmx
+- [ ] bike mountain
+- [x] car
+- [x] police car
 - [ ] **SUV**
 - [ ] **bus**
 
@@ -91,7 +94,7 @@ Tree:
 http://cocodataset.org/#explore
 
 **Personal Objects**
-- [ ] backpack
+- [x] backpack
 - [ ] umbrella
 - [ ] **purse**
 - [ ] **suitcase**
@@ -115,11 +118,10 @@ http://cocodataset.org/#explore
 - [ ] parking meter
 
 Animal
-- [ ] bench
 - [ ] bird
 - [ ] cat
-- [ ] dog
-- [ ] horse
+- [ ] **dog**
+- [ ] **horse**
 - [ ] sheep
 - [ ] cow
 - [ ] elephant
@@ -173,7 +175,7 @@ Electronics Objects
 - [ ] **Flatscreen TV**
 - [ ] **Laptop Computer (open and closed)** 
 - [ ] Remote Control
-- [ ] Smart Phone
+- [ ] **Smart Phone**
 
 Home Appliances
 - [ ] **Microwave**
@@ -181,6 +183,12 @@ Home Appliances
 - [ ] Toaster
 - [ ] **Sink**
 - [ ] **Refrigerator**
+
+Weapon
+- [ ] **handgun**
+- [ ] **shotgun**
+- [ ] **rifle**
+- [ ] **machine gun**
 
 Common Objects
 - [ ] **Book (open and closed and v)**
